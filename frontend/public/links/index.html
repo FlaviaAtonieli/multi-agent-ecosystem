@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Flav.IA — Plataforma de Orquestração de Agentes. Aplicação, vídeo, repositório, RFC, wiki e demais documentos do projeto em um só lugar." />
+    <meta name="theme-color" content="#0a0a10" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <title>Flav.IA — Portfólio e documentação</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="links.css" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Flav.IA — início da página">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span class="brand-text">
+          <strong>Flav.IA</strong>
+          <small>Plataforma de Orquestração de Agentes</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="Seções da página">
+        <a href="#video">Vídeo</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#segmentos">Segmentos</a>
+        <a href="#documentacao">Documentação</a>
+        <a href="#obrigada">Agradecimento</a>
+      </nav>
+      <a class="btn btn-primary btn-small" href="https://jolly-grass-0a3af3f10.2.azurestaticapps.net/">Acessar a plataforma</a>
+    </header>
+
+    <main id="conteudo">
+      <!-- HERO -->
+      <section class="hero" id="inicio">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <span class="kicker">Portfólio · Engenharia de Software · Católica de SC</span>
+            <p class="hero-brand">Flav.IA</p>
+            <h1>
+              <span>Agentes especialistas,</span>
+              <strong>uma decisão rastreável.</strong>
+            </h1>
+            <p class="lede">
+              Uma dúvida técnica real cruza várias áreas. O Flav.IA reúne um comitê de agentes especialistas, consolida as respostas,
+              confere com um Quality Gate e deixa a decisão final nas mãos de uma pessoa — tudo ligado a um <code>Trace ID</code>.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://jolly-grass-0a3af3f10.2.azurestaticapps.net/">Acessar a plataforma <span aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="#video">Assistir ao vídeo</a>
+              <a class="btn btn-ghost" href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem">Ver o repositório</a>
+            </div>
+            <p class="hint">A plataforma abre na página de boas-vindas. Para testar, crie uma conta própria em <strong>Criar conta</strong>.</p>
+          </div>
+
+          <ul class="stats" aria-label="Números do projeto">
+            <li><strong>497</strong><span>testes no backend<br />91,45% de cobertura</span></li>
+            <li><strong>175</strong><span>testes no frontend<br />62,6% das linhas</span></li>
+            <li><strong>0</strong><span>bugs, vulnerabilidades e code smells<br />no SonarCloud</span></li>
+            <li><strong>10</strong><span>áreas de Agent Skills<br />oficiais no catálogo</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- VIDEO -->
+      <section class="section" id="video" aria-labelledby="t-video">
+        <div class="wrap">
+          <span class="kicker">Demonstração</span>
+          <h2 id="t-video">Veja o Flav.IA funcionando</h2>
+          <a class="video-card" href="https://drive.google.com/file/d/1v0vzXbSlsRqxSlCPrNWhUhh79_LreKxE/view?usp=sharing">
+            <span class="play" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5Z" fill="currentColor" /></svg>
+            </span>
+            <span class="video-info">
+              <strong>Vídeo de apresentação</strong>
+              <span>Do cadastro à resposta consolidada, com auditoria e monitoramento · 3 min 32 s</span>
+              <em>Abrir no Google Drive ↗</em>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <!-- COMO FUNCIONA -->
+      <section class="section" id="como-funciona" aria-labelledby="t-como">
+        <div class="wrap">
+          <span class="kicker">Como funciona</span>
+          <h2 id="t-como">Do pedido à resposta, em cinco etapas</h2>
+          <ol class="steps">
+            <li>
+              <span class="step-n">1</span>
+              <h3>Comitê</h3>
+              <p>A solicitação define o comitê. Só as Agent Skills dele respondem.</p>
+            </li>
+            <li>
+              <span class="step-n">2</span>
+              <h3>Contexto</h3>
+              <p>Uma barreira recusa pedidos sem conteúdo e diz o que falta.</p>
+            </li>
+            <li>
+              <span class="step-n">3</span>
+              <h3>Agentes</h3>
+              <p>Cada especialista roda isolado, por MCP, com busca (RAG) na própria base.</p>
+            </li>
+            <li>
+              <span class="step-n">4</span>
+              <h3>Relator</h3>
+              <p>As respostas viram um parecer único, com os arquivos gerados.</p>
+            </li>
+            <li>
+              <span class="step-n">5</span>
+              <h3>Quality Gate</h3>
+              <p>Regras aprovam ou enviam para revisão humana. Tudo fica na auditoria.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- NUVEM DE SEGMENTOS -->
+      <section class="section" id="segmentos" aria-labelledby="t-seg">
+        <div class="wrap">
+          <span class="kicker">Aplicações</span>
+          <h2 id="t-seg">Onde uma orquestração pode ser usada</h2>
+          <p class="section-lede">
+            Qualquer decisão que dependa de mais de uma especialidade. Cada segmento vira um comitê, com as skills e a base de conhecimento dele.
+            Jurídico, Financeiro e Contábil, Aptidão Física e Mental e Jogos já têm exemplo de orquestração pronto no projeto. Os demais são possibilidades de uso.
+          </p>
+          <ul class="cloud" aria-label="Segmentos em que uma orquestração pode ser usada">
+            <li class="w5 c1"><span>Jurídico</span></li>
+            <li class="w5 c2"><span>Financeiro e Contábil</span></li>
+            <li class="w4 c3"><span>Aptidão Física e Mental</span></li>
+            <li class="w5 c4"><span>Jogos Digitais</span></li>
+            <li class="w4 c5"><span>Código Legado</span></li>
+            <li class="w4 c6"><span>Segurança da Informação</span></li>
+            <li class="w3 c2"><span>Arquitetura de Software</span></li>
+            <li class="w4 c1"><span>Saúde</span></li>
+            <li class="w4 c3"><span>Educação</span></li>
+            <li class="w3 c4"><span>Recursos Humanos</span></li>
+            <li class="w3 c5"><span>Compliance e LGPD</span></li>
+            <li class="w3 c6"><span>Auditoria</span></li>
+            <li class="w3 c1"><span>Bancos e Fintechs</span></li>
+            <li class="w3 c2"><span>Seguros</span></li>
+            <li class="w3 c3"><span>Varejo e E-commerce</span></li>
+            <li class="w2 c4"><span>Logística</span></li>
+            <li class="w2 c5"><span>Indústria</span></li>
+            <li class="w2 c6"><span>Agronegócio</span></li>
+            <li class="w2 c1"><span>Energia</span></li>
+            <li class="w2 c2"><span>Telecomunicações</span></li>
+            <li class="w2 c3"><span>Setor Público</span></li>
+            <li class="w2 c4"><span>Construção Civil</span></li>
+            <li class="w2 c5"><span>Farmacêutico</span></li>
+            <li class="w2 c6"><span>Contratos</span></li>
+            <li class="w1 c1"><span>Marketing</span></li>
+            <li class="w1 c2"><span>Atendimento ao Cliente</span></li>
+            <li class="w1 c3"><span>Pesquisa Científica</span></li>
+            <li class="w1 c4"><span>Gestão de Projetos</span></li>
+            <li class="w1 c5"><span>Qualidade e Testes</span></li>
+            <li class="w1 c6"><span>Dados e BI</span></li>
+            <li class="w1 c1"><span>Cibersegurança</span></li>
+            <li class="w1 c2"><span>Engenharia</span></li>
+          </ul>
+          <div class="cta-row center">
+            <a class="btn btn-primary" href="https://jolly-grass-0a3af3f10.2.azurestaticapps.net/">Criar meu comitê na plataforma <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOCUMENTACAO -->
+      <section class="section" id="documentacao" aria-labelledby="t-doc">
+        <div class="wrap">
+          <span class="kicker">Documentação</span>
+          <h2 id="t-doc">Tudo sobre o projeto em um só lugar</h2>
+          <ul class="docs">
+            <li>
+              <a href="https://jolly-grass-0a3af3f10.2.azurestaticapps.net/">
+                <span class="tag">Aplicação</span>
+                <strong>Plataforma em produção</strong>
+                <span>Página de boas-vindas, no Azure Static Web Apps.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem">
+                <span class="tag">Código</span>
+                <strong>Repositório no GitHub</strong>
+                <span>Código, testes, workflows e histórico completo.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem/tree/main/docs/rfc">
+                <span class="tag">Especificação</span>
+                <strong>RFC do projeto</strong>
+                <span>A especificação principal: problema, requisitos e decisões.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem/wiki">
+                <span class="tag">Wiki</span>
+                <strong>Wiki do projeto</strong>
+                <span>Arquitetura, como rodar, segurança, pipeline de IA e validação.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem/blob/main/docs/requisitos-portfolio.md">
+                <span class="tag">Requisitos</span>
+                <strong>Requisitos do portfólio</strong>
+                <span>Cada requisito, o que foi atendido e onde está a evidência.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem/blob/main/docs/architecture/overview.md">
+                <span class="tag">Arquitetura</span>
+                <strong>Visão da arquitetura</strong>
+                <span>Etapas da execução, estados, laços e validação humana.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem/blob/main/docs/architecture/ai-pipeline.md">
+                <span class="tag">IA</span>
+                <strong>Pipeline de IA</strong>
+                <span>RAG, modelos, medições de qualidade e limites.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem/blob/main/docs/architecture/decisions.md">
+                <span class="tag">Decisões</span>
+                <strong>Decisões de arquitetura</strong>
+                <span>O contexto, a escolha e o motivo de cada decisão.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem/blob/main/docs/validation/README.md">
+                <span class="tag">Validação</span>
+                <strong>Relatório de validação</strong>
+                <span>Testes, cobertura, código quebrado de propósito e acessibilidade.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem/blob/main/docs/api/README.md">
+                <span class="tag">API</span>
+                <strong>API (OpenAPI)</strong>
+                <span>Endpoints, contratos e exemplos de uso.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem/blob/main/SECURITY.md">
+                <span class="tag">Segurança</span>
+                <strong>Segurança</strong>
+                <span>Sessão, CSRF, controle de acesso e proteção de dados.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/FlaviaAtonieli/multi-agent-ecosystem/actions">
+                <span class="tag">CI/CD</span>
+                <strong>GitHub Actions</strong>
+                <span>Testes, análise estática, build e publicação a cada push.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://sonarcloud.io/project/overview?id=FlaviaAtonieli_multi-agent-ecosystem">
+                <span class="tag">Qualidade</span>
+                <strong>SonarCloud</strong>
+                <span>Análise de bugs, vulnerabilidades e manutenibilidade.</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://multi-agent-ecosystem-monitor.azurewebsites.net">
+                <span class="tag">Monitoramento</span>
+                <strong>Grafana em produção</strong>
+                <span>Painel com métricas de API, IA e segurança. Pede login.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- AGRADECIMENTO -->
+      <section class="thanks" id="obrigada" aria-labelledby="t-obrigada">
+        <div class="thanks-glow" aria-hidden="true"></div>
+        <div class="wrap thanks-grid">
+          <div class="thanks-copy">
+            <span class="kicker">Agradecimento</span>
+            <h2 id="t-obrigada" class="quote">
+              Não saio daqui sabendo tudo. Saio sabendo o quanto ainda quero aprender, e isso eu devo a quem me ensinou.
+            </h2>
+            <p class="signature">Flavia Antonieli de Souza</p>
+            <ul class="contacts" aria-label="Contato">
+              <li>
+                <a href="mailto:souza.flaviaantonieli@gmail.com">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1Zm0 1 8 6 8-6" /></svg>
+                  <span>souza.flaviaantonieli@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/flavia-antonieli-de-souza-007606205">
+                  <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M5.4 8.6H2.2V20h3.2V8.6ZM3.8 3.5a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 0 0 0-3.8ZM20 20h-3.2v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V20H9.7V8.6h3v1.6c.4-.8 1.5-1.8 3.1-1.8 3.3 0 3.9 2.200 3.9 5V20Z" /></svg>
+                  <span>LinkedIn · Flavia Antonieli</span>
+                </a>
+              </li>
+            </ul>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://jolly-grass-0a3af3f10.2.azurestaticapps.net/">Acessar a plataforma <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="portrait">
+            <img src="assets/flavia.webp" width="900" height="1414" alt="Flavia, autora do projeto, sorrindo, com uma camiseta do Flav.IA" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <span>Flav.IA — Plataforma de Orquestração de Agentes</span>
+        <span>Arquitetura de Integração de Agentes Especialistas em Ambientes Corporativos · Católica de SC</span>
+      </div>
+    </footer>
+
+    <a class="fab" href="https://jolly-grass-0a3af3f10.2.azurestaticapps.net/">Acessar a plataforma <span aria-hidden="true">→</span></a>
+  </body>
+</html>
