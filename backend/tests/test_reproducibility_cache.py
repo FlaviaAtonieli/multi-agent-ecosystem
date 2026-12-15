@@ -191,7 +191,12 @@ class TestEmbeddingCache:
 class TestStaticCache:
     def test_built_assets_are_cached_for_a_long_time_and_the_page_is_not(self) -> None:
         config = json.loads((ROOT / "frontend/public/staticwebapp.config.json").read_text(encoding="utf-8"))
-        rules = {route["route"]: route["headers"]["Cache-Control"] for route in config["routes"]}
+        # Só as regras de cache (com headers): redirecionamentos, como /links, não entram.
+        rules = {
+            route["route"]: route["headers"]["Cache-Control"]
+            for route in config["routes"]
+            if "headers" in route
+        }
 
         assert "immutable" in rules["/assets/*"]
         assert "max-age=31536000" in rules["/assets/*"]
